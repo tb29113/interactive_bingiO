@@ -1,0 +1,21 @@
+export const BINGO_ITEMS = [
+  "FCDK referentie",
+  "Opmerking over Vincent zijne AI",
+  'Laurens die zegt "we zijn nog niet failliet"',
+  "Jef die heel de tijd op zijne gsm zit",
+  'Maxim die zegt "hetgeen dat erop staat"',
+  "Stijn die enkel KUKA op zijn planning heeft",
+  "Laurens die vraagt of er nog aankondigingen zijn en het blijft stil",
+  "Gentian dat weer bij Bonzai team zit",
+  "Planning is leeg maar ze zijn er mee bezig",
+  "Iemand zegt dat Jira niet up-to-date is",
+  "Er valt een stilte na de vraag om blockers",
+  "Teams microfoon staat nog op mute",
+  "Iemand zegt dat het maar een kleine change is",
+  "Er wordt verwezen naar vorige week maandag",
+  "Planning schuift door naar volgende sprint",
+  "Iemand vraagt of iedereen zijn uren invult",
+  "Een demo wordt uitgesteld",
+  "Er komt een last-minute klantvraag binnen",
+  "Iemand zegt dat het lokaal wel werkt"
+] as const;
